@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SILVERAS | Stylish Silver Watches for Everyone</title>
+<meta name="description" content="SILVERAS - Everyday silver watches for men and women. Genuine quality, safe packaging, fast shipping.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f3f5f7;
+    --silver-100:#eceff2;
+    --silver-200:#dde1e6;
+    --silver-300:#c3c9d0;
+    --silver-500:#8a929b;
+    --ink:#20252b;
+    --ink-soft:#5b636c;
+    --accent:#363e47;
+    --radius:20px;
+    --shadow:0 10px 30px rgba(32,37,43,.08);
+    --shadow-lg:0 22px 50px rgba(32,37,43,.16);
+    --max:1180px;
+    --head:"Playfair Display",Georgia,serif;
+    --body:"Poppins","Segoe UI",system-ui,sans-serif;
+    --logo:"Cinzel",Georgia,serif;
+    --metal:linear-gradient(110deg,#6f7780 0%,#2b323a 30%,#9aa2ab 50%,#2b323a 70%,#6f7780 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px}
+  body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.7;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  button{font-family:inherit}
+  .container{width:min(100% - 32px,var(--max));margin-inline:auto}
+  section{padding:88px 0}
+  h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.2}
+
+  /* silver shimmering text */
+  .metal-text{background:var(--metal);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 6s linear infinite}
+  @keyframes shimmer{to{background-position:-250% 0}}
+
+  .section-head{text-align:center;margin-bottom:48px}
+  .eyebrow{display:inline-block;font-size:.75rem;letter-spacing:4px;text-transform:uppercase;color:var(--silver-500);font-weight:500;margin-bottom:10px}
+  .section-head h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+  .section-head p{color:var(--ink-soft);margin-top:8px;font-weight:300}
+  .section-head .line{width:70px;height:3px;border-radius:3px;margin:16px auto 0;background:linear-gradient(90deg,transparent,var(--silver-500),transparent)}
+
+  /* Buttons with shine */
+  .btn{position:relative;overflow:hidden;display:inline-block;padding:13px 30px;border-radius:999px;font-weight:500;font-size:.92rem;letter-spacing:.5px;border:1.5px solid var(--accent);cursor:pointer;transition:.3s;background:var(--accent);color:#fff}
+  .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:.6s}
+  .btn:hover::after{left:140%}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(32,37,43,.25)}
+  .btn.outline{background:transparent;color:var(--accent)}
+  .btn.outline:hover{background:var(--accent);color:#fff}
+
+  /* Reveal on scroll */
+  .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
+  header.scrolled{border-color:var(--silver-200);box-shadow:0 6px 20px rgba(32,37,43,.06)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-family:var(--logo);font-size:1.6rem;font-weight:700;letter-spacing:6px}
+  .nav ul{display:flex;gap:34px}
+  .nav ul a{font-size:.9rem;font-weight:400;color:var(--ink-soft);position:relative;padding:6px 0;transition:.2s}
+  .nav ul a:hover{color:var(--ink)}
+  .nav ul a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:.3s}
+  .nav ul a:hover::after{width:100%}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;width:40px;height:40px;position:relative}
+  .menu-btn span,.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:8px;width:24px;height:2px;background:var(--ink);transition:.3s}
+  .menu-btn span{top:19px}
+  .menu-btn span::before{left:0;top:-7px}
+  .menu-btn span::after{left:0;top:7px}
+  .menu-btn.open span{background:transparent}
+  .menu-btn.open span::before{top:0;transform:rotate(45deg)}
+  .menu-btn.open span::after{top:0;transform:rotate(-45deg)}
+
+  /* Photo slots: replace the empty <div class="slot"></div> with your <img> */
+  .slot{width:100%;height:100%;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#eef0f3 0 14px,#e6e9ed 14px 28px);color:var(--silver-500);font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+  .slot:empty::after{content:"Add photo here"}
+  .slot img{width:100%;height:100%;object-fit:cover}
+
+  /* Hero */
+  .hero{padding:0;position:relative;background:radial-gradient(circle at 85% 15%,#ffffff 0%,#e9ecf0 45%,#dfe3e8 100%);overflow:hidden}
+  .hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.7;animation:drift 12s ease-in-out infinite alternate}
+  .hero::before{width:320px;height:320px;background:#fff;top:-80px;left:-60px}
+  .hero::after{width:380px;height:380px;background:#cdd3da;bottom:-140px;right:20%;animation-delay:-5s}
+  @keyframes drift{to{transform:translate(40px,30px)}}
+  .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;min-height:580px;padding:60px 0}
+  .tag{display:inline-block;font-size:.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--ink-soft);border:1px solid var(--silver-300);padding:6px 16px;border-radius:999px;background:rgba(255,255,255,.8)}
+  .hero h1{font-size:clamp(2.3rem,5.5vw,4rem);margin:20px 0 16px;line-height:1.12}
+  .hero p{color:var(--ink-soft);max-width:470px;margin-bottom:30px;font-weight:300;font-size:1.02rem}
+  .hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+  .trust{display:flex;gap:28px;margin-top:38px;flex-wrap:wrap}
+  .trust div b{display:block;font-family:var(--head);font-size:1.5rem}
+  .trust div span{font-size:.78rem;color:var(--ink-soft);letter-spacing:1px}
+  .hero-art{position:relative;aspect-ratio:1/1;max-height:480px;width:100%;margin-inline:auto;border-radius:30px;overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid #fff;animation:float 6s ease-in-out infinite}
+  @keyframes float{50%{transform:translateY(-14px)}}
+
+  /* hero entrance */
+  .rise{opacity:0;transform:translateY(30px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+  .rise:nth-child(2){animation-delay:.12s}.rise:nth-child(3){animation-delay:.24s}.rise:nth-child(4){animation-delay:.36s}.rise:nth-child(5){animation-delay:.48s}
+  @keyframes rise{to{opacity:1;transform:none}}
+
+  /* Products */
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+  .card{background:#fff;border:1px solid var(--silver-200);border-radius:var(--radius);overflow:hidden;transition:.45s cubic-bezier(.2,.7,.2,1);display:flex;flex-direction:column}
+  .card:hover{transform:translateY(-10px);box-shadow:var(--shadow-lg);border-color:var(--silver-300)}
+  .media{aspect-ratio:4/3;position:relative;overflow:hidden}
+  .media .slot{transition:transform .8s ease}
+  .card:hover .media .slot{transform:scale(1.06)}
+  .media::after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:.9s;pointer-events:none}
+  .card:hover .media::after{left:140%}
+  .badge{position:absolute;top:16px;left:16px;z-index:2;background:var(--accent);color:#fff;font-size:.7rem;padding:5px 14px;border-radius:999px;letter-spacing:2px}
+  .card-body{padding:26px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card-body h3{font-size:1.3rem}
+  .card-body p{color:var(--ink-soft);font-size:.9rem;font-weight:300}
+  .price{display:flex;align-items:baseline;gap:12px;margin:8px 0 14px}
+  .price strong{font-family:var(--head);font-size:1.7rem}
+  .price s{color:var(--silver-500);font-size:.95rem}
+  .price span{color:#2f7a55;font-size:.8rem;font-weight:500;background:#e8f4ee;padding:2px 10px;border-radius:999px}
+  .card .btn{margin-top:auto;text-align:center}
+
+  /* Quality */
+  .quality{background:var(--bg-soft)}
+  .quality-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .factory{aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:6px solid #fff}
+  .quality h2{font-size:clamp(1.8rem,3.6vw,2.5rem);margin:14px 0}
+  .quality p{color:var(--ink-soft);margin-bottom:20px;font-weight:300}
+  .checks{display:grid;gap:12px;margin-bottom:30px}
+  .checks li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem}
+  .checks li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:.75rem;display:grid;place-items:center;margin-top:2px}
+
+  /* Reviews horizontal scroll */
+  .reviews-wrap{position:relative}
+  .reviews{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 30px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .reviews::-webkit-scrollbar{display:none}
+  .review{flex:0 0 min(340px,82%);scroll-snap-align:start;background:#fff;border:1px solid var(--silver-200);border-radius:var(--radius);padding:28px;transition:.4s;position:relative}
+  .review:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+  .review::before{content:"“";position:absolute;top:6px;right:22px;font-family:var(--head);font-size:5rem;color:var(--silver-200);line-height:1}
+  .stars{color:#a3abb4;letter-spacing:3px;margin-bottom:12px;font-size:.95rem}
+  .review p{color:var(--ink-soft);font-size:.93rem;font-weight:300;margin-bottom:20px}
+  .user{display:flex;align-items:center;gap:14px}
+  .user img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:3px solid var(--silver-200);background:var(--silver-100)}
+  .user b{display:block;font-size:.95rem;font-weight:500;line-height:1.3}
+  .user small{color:var(--silver-500);font-size:.78rem}
+  .arrows{display:flex;justify-content:center;gap:12px;margin-top:4px}
+  .arrows button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--silver-300);background:#fff;cursor:pointer;font-size:1.2rem;transition:.3s;color:var(--accent)}
+  .arrows button:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+  /* FAQ */
+  .faq{background:var(--bg-soft)}
+  .faq-list{max-width:800px;margin:auto;display:grid;gap:14px}
+  .faq-item{background:#fff;border:1px solid var(--silver-200);border-radius:16px;transition:.3s}
+  .faq-item.open{box-shadow:var(--shadow);border-color:var(--silver-300)}
+  .faq-q{width:100%;text-align:left;background:none;border:0;cursor:pointer;padding:20px 24px;font-size:1rem;font-weight:500;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:14px}
+  .faq-q i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--silver-100);position:relative;transition:.35s}
+  .faq-q i::before,.faq-q i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--accent);transform:translate(-50%,-50%);transition:.35s}
+  .faq-q i::after{transform:translate(-50%,-50%) rotate(90deg)}
+  .faq-item.open .faq-q i{background:var(--accent)}
+  .faq-item.open .faq-q i::before,.faq-item.open .faq-q i::after{background:#fff}
+  .faq-item.open .faq-q i::after{transform:translate(-50%,-50%) rotate(0)}
+  .faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+  .faq-item.open .faq-a{grid-template-rows:1fr}
+  .faq-a div{overflow:hidden}
+  .faq-a p{padding:0 24px 22px;color:var(--ink-soft);font-weight:300;font-size:.94rem}
+
+  /* Marquee features */
+  .features{padding:0;background:var(--accent);color:#fff;overflow:hidden}
+  .marquee{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .track{display:flex;flex:none;width:max-content;animation:scroll 32s linear infinite}
+  .marquee:hover .track{animation-play-state:paused}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  .feat{display:flex;align-items:center;gap:16px;padding:34px 46px;white-space:nowrap}
+  .feat::after{content:"✦";margin-left:46px;color:#7d8791}
+  .feat svg{width:36px;height:36px;stroke:#e3e7eb;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .feat h4{font-family:var(--head);font-size:1.1rem;font-weight:600;line-height:1.3}
+  .feat p{font-size:.78rem;color:#b9c0c8;font-weight:300}
+
+  /* Footer */
+  footer{background:#1c2126;color:#aeb6be;position:relative}
+  .offer{background:linear-gradient(120deg,#2b323a,#3d4650,#2b323a);padding:46px 0}
+  .offer-inner{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .offer h3{font-size:1.7rem;color:#fff}
+  .offer p{font-size:.9rem;color:#c3c9d0;font-weight:300}
+  .offer form{display:flex;gap:10px;flex:1;min-width:280px;max-width:480px}
+  .offer input{flex:1;min-width:0;padding:14px 22px;border-radius:999px;border:0;font-size:.92rem;font-family:inherit;outline:none}
+  .offer .btn{background:#fff;color:var(--accent);border-color:#fff}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:40px;padding:64px 0 44px}
+  footer .logo{display:inline-block;margin-bottom:14px;background:linear-gradient(110deg,#fff,#9aa2ab,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  footer h5{color:#fff;font-family:var(--body);font-weight:500;font-size:.85rem;margin-bottom:18px;letter-spacing:3px}
+  footer li{margin-bottom:10px;font-size:.9rem;font-weight:300}
+  footer li a{transition:.25s;display:inline-block}
+  footer li a:hover{color:#fff;transform:translateX(5px)}
+  .copy{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;font-size:.82rem;font-weight:300}
+
+  /* WhatsApp float */
+  .wa{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:.3s}
+  .wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--accent);animation:ping 2.2s ease-out infinite}
+  @keyframes ping{to{transform:scale(1.7);opacity:0}}
+  .wa:hover{transform:scale(1.1)}
+  .wa svg{width:26px;height:26px;fill:#fff}
+
+  /* Responsive */
+  @media (max-width:900px){
+    section{padding:64px 0}
+    .hero-inner,.quality-grid{grid-template-columns:1fr;gap:34px}
+    .hero-inner{text-align:center;min-height:auto;padding:40px 0 56px}
+    .hero p{margin-inline:auto}
+    .hero .actions,.trust{justify-content:center}
+    .hero-art{order:-1;max-width:340px}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:760px){
+    .menu-btn{display:block}
+    .nav ul{position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--silver-200);max-height:0;overflow:hidden;transition:max-height .4s ease}
+    .nav ul.show{max-height:360px;box-shadow:0 14px 24px rgba(32,37,43,.08)}
+    .nav ul li a{display:block;padding:16px 24px;border-top:1px solid var(--silver-100)}
+    .nav ul a::after{display:none}
+  }
+  @media (max-width:620px){
+    .grid-2{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr;gap:30px}
+    .offer form{flex-direction:column;max-width:none}
+    .feat{padding:26px 30px}
+    .trust{gap:20px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal,.rise{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="top">
+  <div class="container nav">
+    <a href="#home" class="logo metal-text">SILVERAS</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu"><span></span></button>
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Watches</a></li>
+      <li><a href="#quality">Quality</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#faq">FAQs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO / BANNER -->
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div>
+      <span class="tag rise">Launch Offer</span>
+      <h1 class="rise"><span class="metal-text">Couple Watch Combo</span></h1>
+      <p class="rise">Only for today's first 50 customers.</p>
+      <div class="actions rise">
+        <a href="combo.html" class="btn">Click For FREE</a>
+      </div>
+      
+    </div>
+    <!-- BANNER PHOTO: replace the empty div with  -->
+    <div class="hero-art"><div class="slot"><img src="imgs/banner.png" alt="SILVERAS banner"></div></div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Collection</span>
+      <h2>Our Watches</h2>
+      <p>Choose the one that suits you</p>
+      <div class="line"></div>
+    </div>
+    <div class="grid-2">
+
+      <article class="card reveal">
+        <div class="media">
+          <span class="badge">MEN</span>
+          <!-- MEN WATCH PHOTO:  -->
+          <div class="slot"><img src="imgs/menw.png" alt="SILVERAS Men's Watch"></div>
+        </div>
+        <div class="card-body">
+          <h3>Men's Chrono-Style Quartz Watch</h3>
+          <p>White dial, black sub-dials, red second hand and a sturdy stainless steel strap.</p>
+          <div class="price"><strong>₹499</strong><s>₹795</s><span>38% OFF</span></div>
+          <a href="men.html" class="btn">View Product</a>
+        </div>
+      </article>
+
+      <article class="card reveal d2">
+        <div class="media">
+          <span class="badge">WOMEN</span>
+          <!-- WOMEN WATCH PHOTO:  -->
+          <div class="slot"><img src="imgs/womenw.png" alt="SILVERAS Women's Watch"></div>
+        </div>
+        <div class="card-body">
+          <h3>Women's Roman Dial Watch</h3>
+          <p>Slim and elegant silver dial with Roman numerals and a light link strap.</p>
+          <div class="price"><strong>₹449</strong><s>₹645</s><span>31% OFF</span></div>
+          <a href="women.html" class="btn">View Product</a>
+        </div>
+      </article>
+
+    </div>
+   
+  </div>
+</section>
+
+<!-- QUALITY -->
+<section class="quality" id="quality">
+  <div class="container quality-grid">
+    <!-- FACTORY PHOTO: <img src="https://th-i.thgim.com/public/life-and-style/article20103183.ece/alternates/FREE_385/11WKJaipur5868" alt="SILVERAS factory"> -->
+    <div class="factory reveal"><div class="slot"><img src="https://th-i.thgim.com/public/life-and-style/article20103183.ece/alternates/FREE_385/11WKJaipur5868" alt="SILVERAS factory"></div></div>
+    <div class="reveal d2">
+      <span class="eyebrow">Quality First</span>
+      <h2>Made With Care, Checked Before Shipping</h2>
+      <p>Every SILVERAS watch goes through multiple checks at our production unit, from movement testing to finishing, so the watch you receive is ready to wear.</p>
+      <ul class="checks">
+        <li>Reliable quartz movement with accurate timekeeping</li>
+        <li>Stainless steel strap and case with a clean silver finish</li>
+        <li>Each piece tested before it is packed</li>
+        <li>Bulk and corporate gifting orders accepted</li>
+      </ul>
+      <a href="mailto:leads@silveras.in" class="btn">Bulk Order Inquiry</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What Customers Say</h2>
+      <p>Real feedback from happy buyers</p>
+      <div class="line"></div>
+    </div>
+    <div class="reviews-wrap reveal">
+      <div class="reviews" id="reviews-track">
+        <!-- Profile images: replace src with real customer photos -->
+        <div class="review"><div class="stars">★★★★★</div><p>Looks exactly like the photos. The silver finish is nice and the strap feels solid for the price.</p><div class="user"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-dceHJaAKwGHff-R09sUtryWiuM8cuEF5CjN278GSwg&s=10" alt="Rohit S."><div><b>Dhruv Shah</b><small>Vapi</small></div></div></div>
+        <div class="review"><div class="stars">★★★★★</div><p>Bought the couple set as a gift. Both watches look great and the packing was very safe.</p><div class="user"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQY7NfACzu-hugr00LwcNqDlts-7cebDNnNxrqXrPw_YnDDujayNRaFI4z&s=10" alt="Priya M."><div><b>Priyanka Nathe</b><small>Mumbai</small></div></div></div>
+        <div class="review"><div class="stars">★★★★☆</div><p>Good value watch for daily use. Delivery was quick and support answered my questions fast.</p><div class="user"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkofGVpZ9AsNf9D8LzHwDlEPt97sPuiaSJiCC4c0Y9sf6VP3F4CR50SRE3&s=10" alt="Amit K."><div><b>Amit Negi</b><small>Indore</small></div></div></div>
+        <div class="review"><div class="stars">★★★★★</div><p>The women's watch is light and looks elegant. Got many compliments at a family function.</p><div class="user"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC-bFN9XwsvXsIYqCjiRpLHFi7Xrz3RcKdwdPIS5GQC_nJINmflZwg5-4&s=10" alt="Sneha P."><div><b>Priti Saxena</b><small>Delhi</small></div></div></div>
+        <div class="review"><div class="stars">★★★★★</div><p>Dial is clean and the red second hand looks sharp. Happy with the purchase, will order again.</p><div class="user"><img src="https://d38we5ntdyxyje.cloudfront.net/429198/profile/avatar_medium_square.jpg" alt="Vikas D."><div><b>Vikas D.</b><small>Kanpur</small></div></div></div>
+      </div>
+      <div class="arrows">
+        <button id="prev" aria-label="Previous">&#8592;</button>
+        <button id="next" aria-label="Next">&#8594;</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Help</span>
+      <h2>Frequently Asked Questions</h2>
+      <div class="line"></div>
+    </div>
+    <div class="faq-list reveal" id="faq-list">
+      <div class="faq-item open"><button class="faq-q">Are SILVERAS watches original and genuine?<i></i></button><div class="faq-a"><div><p>Yes. Every watch is a genuine SILVERAS product and is checked before dispatch.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q">Is the watch water resistant?<i></i></button><div class="faq-a"><div><p>The watch is splash and sweat resistant. Please avoid swimming, bathing or hot water with it.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q">How long does delivery take?<i></i></button><div class="faq-a"><div><p>Most orders arrive within 4 to 7 working days depending on your location.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q">What is the return or replacement policy?<i></i></button><div class="faq-a"><div><p>If you receive a damaged or wrong product, contact us within 7 days of delivery for a replacement.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q">Do the sub-dials on the men's watch work?<i></i></button><div class="faq-a"><div><p>The sub-dials are part of the design and are decorative. The watch shows time with hour, minute and second hands.</p></div></div></div>
+      <div class="faq-item"><button class="faq-q">Do you accept bulk orders?<i></i></button><div class="faq-a"><div><p>Yes. Click the Bulk Order button or contact us for special pricing.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES MARQUEE -->
+<section class="features">
+  <div class="marquee">
+    <div class="track" id="track">
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><path d="M1 6h13v10H1z"/><path d="M14 9h5l3 3v4h-8"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+        <div><h4>Fast Shipping</h4><p>Quick delivery across India</p></div>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>
+        <div><h4>Safe Packaging</h4><p>Secure box, no transit damage</p></div>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="2" y="14" width="4" height="6" rx="1"/><rect x="18" y="14" width="4" height="6" rx="1"/><path d="M20 20c0 1.5-2 2-5 2"/></svg>
+        <div><h4>Customer Support</h4><p>Friendly help when you need it</p></div>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5L16 9.5"/></svg>
+        <div><h4>Genuine Product</h4><p>100% original SILVERAS quality</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="offer">
+    <div class="container offer-inner">
+      <div>
+        <h3>Get Offers &amp; New Arrivals</h3>
+        <p>Join our email list for exclusive discounts and launches.</p>
+      </div>
+      <form id="offerForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo">SILVERAS</a>
+      <p style="font-size:.9rem;font-weight:300">Simple, stylish silver watches made for everyday life.</p>
+    </div>
+    <div>
+      <h5>LINKS</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="wr.html">Warranty Registration</a></li>
+        <li><a href="https://ship.nimbuspost.com/tracking" target="_blank">Order Tracking</a></li>
+        <li><a href="pr.html">Product Return</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>POLICIES</h5>
+      <ul>
+        <li><a href="pp.html">Privacy Policy</a></li>
+        <li><a href="rnrp.html">Return & Refund Policy</a></li>
+        <li><a href="sp.html">Shipping Policy</a></li>
+        <li><a href="tnc.html">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>CONTACT US</h5>
+      <ul>
+        <li><a href="tel:9534567980">+91 95345 67980</a></li>
+        <li><a href="mailto:support@silveras.in">support@silveras.in</a></li>
+        <li>Plot No. 707/E, Phase III, GIDC, Vapi, Gujarat 396195.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <div class="container">© <span id="yr">2026</span> SILVERAS. All Rights Reserved.</div>
+  </div>
+</footer>
+
+<!-- WhatsApp button (put your number) -->
+<!--
+<a class="wa" href="https://wa.me/910000000000" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.2 1.4z"/></svg>
+</a>
+-->
+<script>
+  // Mobile menu
+  const btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+  btn.addEventListener('click',()=>{btn.classList.toggle('open');menu.classList.toggle('show')});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{btn.classList.remove('open');menu.classList.remove('show')}));
+
+  // Header shadow on scroll
+  const header=document.getElementById('top');
+  const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>10);
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Reveal on scroll
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // FAQ: only one open at a time
+  const items=document.querySelectorAll('.faq-item');
+  items.forEach(item=>item.querySelector('.faq-q').addEventListener('click',()=>{
+    const wasOpen=item.classList.contains('open');
+    items.forEach(i=>i.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  }));
+
+  // Reviews arrows
+  const rt=document.getElementById('reviews-track');
+  const step=()=>rt.querySelector('.review').offsetWidth+22;
+  document.getElementById('next').onclick=()=>rt.scrollBy({left:step(),behavior:'smooth'});
+  document.getElementById('prev').onclick=()=>rt.scrollBy({left:-step(),behavior:'smooth'});
+
+  // Marquee loop: duplicate content until it fills, then seamless -50% loop
+  const track=document.getElementById('track');
+  const original=track.innerHTML;
+  const setWidth=track.scrollWidth||1;
+  let half=Math.max(1,Math.ceil(window.innerWidth/setWidth)+1); // copies per half
+  track.innerHTML=original.repeat(half*2); // two equal halves = seamless -50% loop
+
+  // Footer newsletter + year
+  document.getElementById('offerForm').addEventListener('submit',e=>{e.preventDefault();alert('Thanks for subscribing!');e.target.reset()});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

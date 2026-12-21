@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Men's Chrono-Style Quartz Watch | SILVERAS</title>
+<meta name="description" content="SILVERAS Men's Chrono-Style Quartz Watch - white dial, stainless steel strap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;--bg-soft:#f3f5f7;
+    --silver-100:#eceff2;--silver-200:#dde1e6;--silver-300:#c3c9d0;--silver-500:#8a929b;
+    --ink:#20252b;--ink-soft:#5b636c;--accent:#363e47;
+    --radius:20px;
+    --shadow:0 10px 30px rgba(32,37,43,.08);--shadow-lg:0 22px 50px rgba(32,37,43,.16);
+    --max:1180px;
+    --head:"Playfair Display",Georgia,serif;
+    --body:"Poppins","Segoe UI",system-ui,sans-serif;
+    --logo:"Cinzel",Georgia,serif;
+    --metal:linear-gradient(110deg,#6f7780 0%,#2b323a 30%,#9aa2ab 50%,#2b323a 70%,#6f7780 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px;font-size:14.5px}
+  hr{border:0;border-top:1px solid var(--silver-200);margin:0}
+  body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body.lock{overflow:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  button{font-family:inherit}
+  .container{width:min(100% - 32px,var(--max));margin-inline:auto}
+  section{padding:70px 0}
+  h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.2}
+  .metal-text{background:var(--metal);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 6s linear infinite}
+  @keyframes shimmer{to{background-position:-250% 0}}
+  .section-head{text-align:center;margin-bottom:40px}
+  .eyebrow{display:inline-block;font-size:.75rem;letter-spacing:4px;text-transform:uppercase;color:var(--silver-500);font-weight:500;margin-bottom:10px}
+  .section-head h2{font-size:clamp(1.7rem,3.6vw,2.4rem)}
+  .section-head .line{width:70px;height:3px;border-radius:3px;margin:16px auto 0;background:linear-gradient(90deg,transparent,var(--silver-500),transparent)}
+
+  .btn{position:relative;overflow:hidden;display:inline-block;padding:14px 34px;border-radius:999px;font-weight:500;font-size:.95rem;letter-spacing:.5px;border:1.5px solid var(--accent);cursor:pointer;transition:.3s;background:var(--accent);color:#fff;text-align:center}
+  .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:.6s}
+  .btn:hover::after{left:140%}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(32,37,43,.25)}
+
+  .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.12s}.d2{transition-delay:.24s}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
+  header.scrolled{border-color:var(--silver-200);box-shadow:0 6px 20px rgba(32,37,43,.06)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-family:var(--logo);font-size:1.6rem;font-weight:700;letter-spacing:6px}
+  .nav ul{display:flex;gap:34px}
+  .nav ul a{font-size:.9rem;color:var(--ink-soft);position:relative;padding:6px 0;transition:.2s}
+  .nav ul a:hover,.nav ul a.active{color:var(--ink)}
+  .nav ul a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:.3s}
+  .nav ul a:hover::after,.nav ul a.active::after{width:100%}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;width:40px;height:40px;position:relative}
+  .menu-btn span,.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:8px;width:24px;height:2px;background:var(--ink);transition:.3s}
+  .menu-btn span{top:19px}
+  .menu-btn span::before{left:0;top:-7px}
+  .menu-btn span::after{left:0;top:7px}
+  .menu-btn.open span{background:transparent}
+  .menu-btn.open span::before{top:0;transform:rotate(45deg)}
+  .menu-btn.open span::after{top:0;transform:rotate(-45deg)}
+
+  /* Photo slots: replace the empty <div class="slot"></div> contents with <img src="..."> */
+  .slot{width:100%;height:100%;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#eef0f3 0 14px,#e6e9ed 14px 28px);color:var(--silver-500);font-size:.72rem;letter-spacing:2px;text-transform:uppercase;text-align:center;cursor:zoom-in}
+  .slot:empty::after{content:"Add photo"}
+  .slot img{width:100%;height:100%;object-fit:cover}
+
+  /* Breadcrumb */
+  .crumbs{padding:22px 0 0;font-size:.82rem;color:var(--silver-500)}
+  .crumbs a:hover{color:var(--ink)}
+  .crumbs span{margin:0 8px}
+
+  /* Product top */
+  .product{padding:26px 0 56px}
+  .product-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+  .gallery{position:sticky;top:96px}
+  .main-photo{aspect-ratio:1/1;border-radius:var(--radius);overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow-lg);position:relative}
+  .main-photo .hint{position:absolute;right:14px;bottom:14px;background:rgba(255,255,255,.9);color:var(--ink-soft);font-size:.72rem;letter-spacing:1px;padding:4px 12px;border-radius:999px;pointer-events:none}
+  .thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+  .thumb{aspect-ratio:1/1;border-radius:12px;overflow:hidden;border:2px solid var(--silver-200);transition:.3s}
+  .thumb:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:var(--shadow)}
+
+  .info .tag{display:inline-block;font-size:.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--ink-soft);border:1px solid var(--silver-300);padding:5px 14px;border-radius:999px;background:#fff}
+  .info h1{font-size:clamp(1.5rem,3vw,2rem);margin:14px 0 10px}
+  .rating{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:.85rem}
+  .rating .stars{color:#a3abb4;letter-spacing:3px}
+  .price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:22px 0 6px}
+  .price strong{font-family:var(--head);font-size:2.1rem}
+  .price s{color:var(--silver-500);font-size:1.15rem}
+  .price span{color:#2f7a55;font-size:.85rem;font-weight:500;background:#e8f4ee;padding:4px 14px;border-radius:999px}
+  .tax{font-size:.8rem;color:var(--silver-500);margin-bottom:26px}
+  .info .btn{width:100%;font-size:1.05rem;padding:16px}
+  .points{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+  .points div{background:var(--bg-soft);border-radius:14px;padding:14px 10px;text-align:center;font-size:.78rem;color:var(--ink-soft);line-height:1.4}
+  .points b{display:block;color:var(--ink);font-weight:500;font-size:.85rem}
+
+  /* Description + specs */
+  .details{padding:50px 0}
+  .details-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .panel h3{font-size:1.2rem;margin-bottom:14px}
+  .panel p{color:var(--ink-soft);font-weight:300;font-size:.9rem;margin-bottom:12px}
+  .panel ul{display:grid;gap:8px;margin-top:6px}
+  .panel li{display:flex;gap:10px;font-size:.88rem;color:var(--ink-soft);font-weight:300}
+  .panel li::before{content:"–";flex:none;color:var(--silver-500)}
+  table{width:100%;border-collapse:collapse;font-size:.85rem}
+  tr{border-bottom:1px solid var(--silver-100)}
+  tr:first-child{border-top:1px solid var(--silver-100)}
+  th,td{padding:9px 0;text-align:left;vertical-align:top}
+  th{width:40%;font-weight:500;color:var(--ink)}
+  td{color:var(--ink-soft);font-weight:300}
+
+  /* Reviews */
+  .summary{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:14px;color:var(--ink-soft)}
+  .summary b{font-family:var(--head);font-size:2.2rem;color:var(--ink)}
+  .summary .stars{color:#a3abb4;letter-spacing:3px}
+  .reviews{max-width:780px;margin:auto;display:flex;flex-direction:column;gap:26px}
+  .review{padding:0}
+  .user{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+  .user img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--silver-200);background:var(--silver-100)}
+  .user b{display:block;font-weight:500;line-height:1.3}
+  .verified{display:inline-flex;align-items:center;gap:6px;font-size:.72rem;color:#2f7a55;background:#e8f4ee;padding:2px 10px;border-radius:999px;margin-top:3px}
+  .verified::before{content:"✓";font-weight:700}
+  .review .stars{color:#a3abb4;letter-spacing:3px;font-size:.9rem;margin-bottom:8px}
+  .review p{color:var(--ink-soft);font-weight:300;font-size:.93rem;margin-bottom:16px}
+  .rphotos{display:grid;grid-template-columns:repeat(3,84px);gap:10px}
+  .rphotos .slot{aspect-ratio:1/1;height:auto;border-radius:10px;overflow:hidden}
+  .rphotos .slot:empty::after{content:"Photo"}
+
+  /* Footer (same as home) */
+  footer{background:#1c2126;color:#aeb6be}
+  .offer{background:linear-gradient(120deg,#2b323a,#3d4650,#2b323a);padding:46px 0}
+  .offer-inner{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .offer h3{font-size:1.7rem;color:#fff}
+  .offer p{font-size:.9rem;color:#c3c9d0;font-weight:300}
+  .offer form{display:flex;gap:10px;flex:1;min-width:280px;max-width:480px}
+  .offer input{flex:1;min-width:0;padding:14px 22px;border-radius:999px;border:0;font-size:.92rem;font-family:inherit;outline:none}
+  .offer .btn{background:#fff;color:var(--accent);border-color:#fff}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:40px;padding:64px 0 44px}
+  footer .logo{display:inline-block;margin-bottom:14px;background:linear-gradient(110deg,#fff,#9aa2ab,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  footer h5{color:#fff;font-family:var(--body);font-weight:500;font-size:.85rem;margin-bottom:18px;letter-spacing:3px}
+  footer li{margin-bottom:10px;font-size:.9rem;font-weight:300}
+  footer li a{transition:.25s;display:inline-block}
+  footer li a:hover{color:#fff;transform:translateX(5px)}
+  .copy{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;font-size:.82rem;font-weight:300}
+
+  .wa{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:.3s}
+  .wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--accent);animation:ping 2.2s ease-out infinite}
+  @keyframes ping{to{transform:scale(1.7);opacity:0}}
+  .wa:hover{transform:scale(1.1)}
+  .wa svg{width:26px;height:26px;fill:#fff}
+
+  /* Fullscreen lightbox */
+  .lb{position:fixed;inset:0;z-index:100;background:rgba(12,14,17,.95);display:none;align-items:center;justify-content:center;opacity:0;transition:opacity .3s}
+  .lb.show{display:flex}
+  .lb.fade{opacity:1}
+  .lb-stage{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:70px 16px}
+  .lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;animation:zoom .35s ease}
+  .lb-ph{width:min(520px,90%);aspect-ratio:1/1;border-radius:12px;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#2a3037 0 14px,#242a30 14px 28px);color:#8a929b;letter-spacing:3px;text-transform:uppercase;font-size:.8rem;animation:zoom .35s ease}
+  @keyframes zoom{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+  .lb-btn{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:1.4rem;cursor:pointer;transition:.25s;display:grid;place-items:center}
+  .lb-btn:hover{background:rgba(255,255,255,.28)}
+  .lb-close{top:16px;right:16px;font-size:1.6rem}
+  .lb-prev{left:16px;top:50%;transform:translateY(-50%)}
+  .lb-next{right:16px;top:50%;transform:translateY(-50%)}
+  .lb-count{position:absolute;top:26px;left:50%;transform:translateX(-50%);color:#c3c9d0;font-size:.85rem;letter-spacing:3px}
+
+  /* Responsive */
+  @media (max-width:900px){
+    section{padding:56px 0}
+    .product-grid,.details-grid{grid-template-columns:1fr;gap:34px}
+    .gallery{position:static}
+    .reviews{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:760px){
+    .menu-btn{display:block}
+    .nav ul{position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--silver-200);max-height:0;overflow:hidden;transition:max-height .4s ease}
+    .nav ul.show{max-height:360px;box-shadow:0 14px 24px rgba(32,37,43,.08)}
+    .nav ul li a{display:block;padding:16px 24px;border-top:1px solid var(--silver-100)}
+    .nav ul a::after{display:none}
+  }
+  @media (max-width:620px){
+    .footer-grid{grid-template-columns:1fr;gap:30px}
+    .offer form{flex-direction:column;max-width:none}
+    .thumbs{gap:8px}
+    .panel{padding:24px 20px}
+    .points{grid-template-columns:1fr 1fr 1fr;gap:8px}
+    .lb-prev,.lb-next{width:42px;height:42px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="top">
+  <div class="container nav">
+    <a href="index.html" class="logo metal-text">SILVERAS</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu"><span></span></button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#products" class="active">Watches</a></li>
+      <li><a href="index.html#quality">Quality</a></li>
+      <li><a href="index.html#reviews">Reviews</a></li>
+      <li><a href="index.html#faq">FAQs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<div class="container"><hr></div>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | SILVERAS</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;--bg-soft:#f3f5f7;
+    --silver-100:#eceff2;--silver-200:#dde1e6;--silver-300:#c3c9d0;--silver-500:#8a929b;
+    --ink:#20252b;--ink-soft:#5b636c;--accent:#363e47;
+    --max:1180px;
+    --head:"Playfair Display",Georgia,serif;
+    --body:"Poppins","Segoe UI",system-ui,sans-serif;
+    --logo:"Cinzel",Georgia,serif;
+    --metal:linear-gradient(110deg,#6f7780 0%,#2b323a 30%,#9aa2ab 50%,#2b323a 70%,#6f7780 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px;font-size:14.5px}
+  hr{border:0;border-top:1px solid var(--silver-200);margin:0}
+  body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  button{font-family:inherit}
+  .container{width:min(100% - 32px,var(--max));margin-inline:auto}
+  h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.2}
+  .metal-text{background:var(--metal);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 6s linear infinite}
+  @keyframes shimmer{to{background-position:-250% 0}}
+
+  .btn{position:relative;overflow:hidden;display:inline-block;padding:13px 30px;border-radius:999px;font-weight:500;font-size:.92rem;letter-spacing:.5px;border:1.5px solid var(--accent);cursor:pointer;transition:.3s;background:var(--accent);color:#fff;text-align:center}
+  .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:.6s}
+  .btn:hover::after{left:140%}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(32,37,43,.25)}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
+  header.scrolled{border-color:var(--silver-200);box-shadow:0 6px 20px rgba(32,37,43,.06)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-family:var(--logo);font-size:1.6rem;font-weight:700;letter-spacing:6px}
+  .nav ul{display:flex;gap:34px}
+  .nav ul a{font-size:.9rem;color:var(--ink-soft);position:relative;padding:6px 0;transition:.2s}
+  .nav ul a:hover{color:var(--ink)}
+  .nav ul a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:.3s}
+  .nav ul a:hover::after{width:100%}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;width:40px;height:40px;position:relative}
+  .menu-btn span,.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:8px;width:24px;height:2px;background:var(--ink);transition:.3s}
+  .menu-btn span{top:19px}
+  .menu-btn span::before{left:0;top:-7px}
+  .menu-btn span::after{left:0;top:7px}
+  .menu-btn.open span{background:transparent}
+  .menu-btn.open span::before{top:0;transform:rotate(45deg)}
+  .menu-btn.open span::after{top:0;transform:rotate(-45deg)}
+
+  /* Checkout page */
+  .crumbs{padding:22px 0 0;font-size:.82rem;color:var(--silver-500)}
+  .crumbs a:hover{color:var(--ink)}
+  .crumbs span{margin:0 8px}
+  .page{padding:20px 0 70px}
+  .co{max-width:560px;margin:0 auto}
+  .co-title{font-size:clamp(1.6rem,4vw,2rem);margin-bottom:22px}
+
+  .co-prod{display:flex;gap:16px;align-items:center;padding-bottom:20px}
+  .co-photo{flex:none;width:96px;height:96px;aspect-ratio:1/1;border-radius:14px;overflow:hidden;border:1px solid var(--silver-200);background:repeating-linear-gradient(135deg,#eef0f3 0 10px,#e6e9ed 10px 20px)}
+  .co-photo img{width:100%;height:100%;object-fit:cover}
+  .co-name{font-size:1.15rem;line-height:1.3}
+  .co-meta{font-size:.82rem;color:var(--ink-soft);font-weight:300;margin-top:2px}
+
+  .co-sum{padding:18px 0}
+  .co-line{display:flex;justify-content:space-between;gap:10px;padding:3px 0;font-size:.92rem;color:var(--ink-soft)}
+  .co-line span:last-child{color:var(--ink)}
+  .co-green span:last-child{color:#2f7a55}
+  .co-total{margin-top:8px;padding-top:12px;border-top:1px dashed var(--silver-300);font-weight:600;font-size:1.05rem}
+  .co-total span{color:var(--ink)!important}
+
+  .co-head{font-size:1.3rem;margin:26px 0 16px}
+  .co-field{margin-bottom:14px}
+  .co-field label{display:block;font-size:.8rem;font-weight:500;color:var(--ink-soft);margin-bottom:4px}
+  .co-field input,.co-field textarea{width:100%;padding:12px 16px;border:1.5px solid var(--silver-300);border-radius:12px;font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;outline:none;transition:.25s;resize:vertical}
+  .co-field input:focus,.co-field textarea:focus{border-color:var(--accent)}
+  .co-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .co-note{min-height:18px;margin-top:4px;font-size:.78rem;color:var(--ink-soft)}
+  .co-note.co-err{color:#c0392b}
+  .co-delivery{margin:4px 0 16px;padding:11px 14px;border-radius:12px;background:#e8f4ee;color:#2f7a55;font-size:.9rem;font-weight:500;text-align:center}
+
+  .co-pay{display:block;width:100%;padding:15px;border:1.5px solid var(--accent);border-radius:999px;background:var(--accent);color:#fff;text-align:center;font-size:1.05rem;font-weight:500;letter-spacing:.5px;cursor:pointer;transition:.3s;margin-top:8px}
+  .co-pay:hover:not(.co-disabled){transform:translateY(-2px);box-shadow:0 10px 22px rgba(32,37,43,.25)}
+  .co-pay.co-disabled{background:var(--silver-200);border-color:var(--silver-200);color:var(--silver-500);cursor:not-allowed;pointer-events:none}
+
+  /* Footer */
+  footer{background:#1c2126;color:#aeb6be}
+  .offer{background:linear-gradient(120deg,#2b323a,#3d4650,#2b323a);padding:46px 0}
+  .offer-inner{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .offer h3{font-size:1.7rem;color:#fff}
+  .offer p{font-size:.9rem;color:#c3c9d0;font-weight:300}
+  .offer form{display:flex;gap:10px;flex:1;min-width:280px;max-width:480px}
+  .offer input{flex:1;min-width:0;padding:14px 22px;border-radius:999px;border:0;font-size:.92rem;font-family:inherit;outline:none}
+  .offer .btn{background:#fff;color:var(--accent);border-color:#fff}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:40px;padding:64px 0 44px}
+  footer .logo{display:inline-block;margin-bottom:14px;background:linear-gradient(110deg,#fff,#9aa2ab,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  footer h5{color:#fff;font-family:var(--body);font-weight:500;font-size:.85rem;margin-bottom:18px;letter-spacing:3px}
+  footer li{margin-bottom:10px;font-size:.9rem;font-weight:300}
+  footer li a{transition:.25s;display:inline-block}
+  footer li a:hover{color:#fff;transform:translateX(5px)}
+  .copy{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;font-size:.82rem;font-weight:300}
+
+  .wa{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:.3s}
+  .wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--accent);animation:ping 2.2s ease-out infinite}
+  @keyframes ping{to{transform:scale(1.7);opacity:0}}
+  .wa:hover{transform:scale(1.1)}
+  .wa svg{width:26px;height:26px;fill:#fff}
+
+  @media (max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:760px){
+    .menu-btn{display:block}
+    .nav ul{position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--silver-200);max-height:0;overflow:hidden;transition:max-height .4s ease}
+    .nav ul.show{max-height:360px;box-shadow:0 14px 24px rgba(32,37,43,.08)}
+    .nav ul li a{display:block;padding:16px 24px;border-top:1px solid var(--silver-100)}
+    .nav ul a::after{display:none}
+  }
+  @media (max-width:620px){
+    .footer-grid{grid-template-columns:1fr;gap:30px}
+    .offer form{flex-direction:column;max-width:none}
+    .co-two{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<main class="page">
+  <div class="container">
+    <div class="co">
+
+      <h1 class="co-title">Checkout Details</h1>
+
+      <!-- Product summary -->
+      <div class="co-prod">
+        <div class="co-photo">
+          <img src="imgs/menw.png">
+        </div>
+
+        <div>
+          <h2 class="co-name" id="coName">SILVERAS Men's Chrono-Style Quartz Watch</h2>
+          <p class="co-meta">Qty: 1</p>
+        </div>
+      </div>
+
+      <hr>
+
+      <!-- Price details -->
+      <div class="co-sum">
+
+        <div class="co-line">
+          <span>Price</span>
+          <span id="coMrp">₹795</span>
+        </div>
+
+        <div class="co-line co-green">
+          <span>Discount Applied</span>
+          <span id="coDisc">-₹296</span>
+        </div>
+
+        <div class="co-line">
+          <span>Delivery Fees</span>
+          <span id="coShip">₹0</span>
+        </div>
+
+        <div class="co-line co-total">
+          <span>Total</span>
+          <span id="coTotal">₹499</span>
+        </div>
+
+      </div>
+
+      <hr>
+
+      <h2 class="co-head">Delivery Details</h2>
+
+      <div class="co-field">
+        <label for="coFullName">Full Name</label>
+        <input type="text" id="coFullName" autocomplete="name" placeholder="Enter your full name">
+      </div>
+
+      <div class="co-field">
+        <label for="coPhone">Contact Number</label>
+        <input type="tel" id="coPhone" inputmode="numeric" maxlength="10" autocomplete="tel" placeholder="10-digit mobile number">
+      </div>
+
+      <div class="co-field">
+        <label for="coEmail">Email</label>
+        <input type="email" id="coEmail" autocomplete="email" placeholder="you@example.com">
+      </div>
+
+      <div class="co-field">
+        <label for="coAddress">Full Address</label>
+        <textarea id="coAddress" rows="3" autocomplete="street-address" placeholder="House no, building, street, area"></textarea>
+      </div>
+
+      <div class="co-field">
+        <label for="coPin">Pincode</label>
+        <input type="text" id="coPin" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="6-digit pincode">
+
+        <p class="co-note" id="coPinNote"></p>
+      </div>
+
+      <div class="co-two">
+
+        <div class="co-field">
+          <label for="coCity">City</label>
+          <input type="text" id="coCity" autocomplete="address-level2" placeholder="City">
+        </div>
+
+        <div class="co-field">
+          <label for="coState">State</label>
+          <input type="text" id="coState" autocomplete="address-level1" placeholder="State">
+        </div>
+
+      </div>
+
+      <p class="co-delivery" id="coDelivery" hidden>
+        Delivery within 5-7 days
+      </p>
+
+
+      <!-- Pay Now Button -->
+      <button type="button"
+              class="co-pay co-disabled"
+              id="coPay"
+              disabled
+              style="width:100%;border:0;font-family:inherit;cursor:not-allowed;opacity:0.5;">
+        Pay Now
+      </button>
+
+      <!-- Validation Message -->
+      <p id="coStatus"
+         style="font-size:12px;color:#777;text-align:center;margin:10px 0 0;">
+        Initializing checkout...
+      </p>
+
+    </div>
+  </div>
+</main>
+
+
+<!-- WhatsApp Button -->
+<a class="wa" href="https://wa.me/910000000000" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.2 1.4z"/></svg>
+</a>
+
+
+<script>
+(function(){
+
+  function initCheckout(){
+
+    /* ===== SETTINGS ===== */
+
+    var PRICE = 795;
+    var DISCOUNT = 296;
+    var SHIPPING = 0;
+    var PAY_URL = 'www.payment.php';
+
+    /* ==================== */
+
+    var total = PRICE - DISCOUNT + SHIPPING;
+
+    var name = document.getElementById('coFullName');
+    var phone = document.getElementById('coPhone');
+    var email = document.getElementById('coEmail');
+    var address = document.getElementById('coAddress');
+    var pin = document.getElementById('coPin');
+    var city = document.getElementById('coCity');
+    var state = document.getElementById('coState');
+
+    var pay = document.getElementById('coPay');
+    var status = document.getElementById('coStatus');
+    var note = document.getElementById('coPinNote');
+    var delivery = document.getElementById('coDelivery');
+
+
+    // Update price details
+    document.getElementById('coMrp').textContent = '₹' + PRICE;
+    document.getElementById('coDisc').textContent = '-₹' + DISCOUNT;
+    document.getElementById('coShip').textContent = '₹' + SHIPPING;
+    document.getElementById('coTotal').textContent = '₹' + total;
+
+
+    // Form validation
+    function checkForm(){
+
+      var error = '';
+
+      if(name.value.trim() === ''){
+
+        error = 'Please enter full name';
+
+      }else if(!/^\d{10}$/.test(phone.value.trim())){
+
+        error = 'Please enter a valid 10-digit mobile number';
+
+      }else if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){
+
+        error = 'Please enter a valid email';
+
+      }else if(address.value.trim() === ''){
+
+        error = 'Please enter full address';
+
+      }else if(!/^\d{6}$/.test(pin.value.trim())){
+
+        error = 'Please enter a 6-digit pincode';
+
+      }else if(city.value.trim() === ''){
+
+        error = 'Please enter city';
+
+      }else if(state.value.trim() === ''){
+
+        error = 'Please enter state';
+
+      }
+
+
+      if(error !== ''){
+
+        pay.disabled = true;
+
+        pay.classList.add('co-disabled');
+
+        pay.style.opacity = '0.5';
+
+        pay.style.cursor = 'not-allowed';
+
+        pay.style.pointerEvents = 'none';
+
+        status.textContent = error;
+
+        return false;
+
+      }
+
+
+      // Activate Pay Now
+      pay.disabled = false;
+
+      pay.classList.remove('co-disabled');
+
+      pay.style.opacity = '1';
+
+      pay.style.cursor = 'pointer';
+
+      pay.style.pointerEvents = 'auto';
+
+      status.textContent = '';
+
+      return true;
+
+    }
+
+
+    // Mobile number validation
+    phone.addEventListener('input', function(){
+
+      phone.value = phone.value
+        .replace(/\D/g, '')
+        .slice(0, 10);
+
+      checkForm();
+
+    });
+
+
+    // Pincode detection
+    var lastPin = '';
+    var autoCity = '';
+    var autoState = '';
+    var requestId = 0;
+
+
+    function detectPincode(){
+
+      pin.value = pin.value
+        .replace(/\D/g, '')
+        .slice(0, 6);
+
+      var pincode = pin.value;
+
+      if(pincode === lastPin) return;
+
+      lastPin = pincode;
+
+      var currentRequest = ++requestId;
+
+
+      // Clear previously detected values
+      if(city.value === autoCity){
+        city.value = '';
+      }
+
+      if(state.value === autoState){
+        state.value = '';
+      }
+
+      autoCity = '';
+      autoState = '';
+
+      delivery.hidden = true;
+
+      note.textContent = '';
+
+      checkForm();
+
+
+      if(pincode.length !== 6) return;
+
+
+      note.textContent = 'Checking pincode...';
+
+      note.style.color = '#777';
+
+
+      fetch('https://api.postalpincode.in/pincode/' + pincode)
+
+        .then(function(response){
+
+          if(!response.ok){
+            throw new Error('Request failed');
+          }
+
+          return response.json();
+
+        })
+
+        .then(function(data){
+
+          if(currentRequest !== requestId) return;
+
+          if(data && data[0] &&
+             data[0].Status === 'Success' &&
+             data[0].PostOffice &&
+             data[0].PostOffice.length > 0){
+
+            var post = data[0].PostOffice[0];
+
+
+            if(city.value.trim() === ''){
+
+              autoCity = post.District || '';
+
+              city.value = autoCity;
+
+            }
+
+
+            if(state.value.trim() === ''){
+
+              autoState = post.State || '';
+
+              state.value = autoState;
+
+            }
+
+
+            note.textContent = '';
+
+            delivery.hidden = false;
+
+          }else{
+
+            note.textContent = 'Enter city and state manually.';
+
+          }
+
+
+          checkForm();
+
+        })
+
+        .catch(function(){
+
+          if(currentRequest !== requestId) return;
+
+          note.textContent = 'Enter city and state manually.';
+
+          checkForm();
+
+        });
+
+    }
+
+
+    // Detect pincode
+    pin.addEventListener('input', detectPincode);
+
+    pin.addEventListener('change', detectPincode);
+
+
+    // Check all fields
+    var fields = [name, phone, email, address, pin, city, state];
+
+    fields.forEach(function(field){
+
+      field.addEventListener('input', checkForm);
+
+      field.addEventListener('change', checkForm);
+
+      field.addEventListener('blur', checkForm);
+
+    });
+
+
+    // Also check browser autofill
+    setInterval(function(){
+
+      if(pin.value !== lastPin){
+
+        detectPincode();
+
+      }
+
+      checkForm();
+
+    }, 500);
+
+
+    // Pay Now click
+    pay.addEventListener('click', function(){
+
+      if(!checkForm()) return;
+
+
+      try{
+
+        sessionStorage.setItem('silverasCheckout', JSON.stringify({
+
+          product: document.getElementById('coName').textContent.trim(),
+
+          total: total,
+
+          name: name.value.trim(),
+
+          phone: phone.value.trim(),
+
+          email: email.value.trim(),
+
+          address: address.value.trim(),
+
+          pincode: pin.value.trim(),
+
+          city: city.value.trim(),
+
+          state: state.value.trim()
+
+        }));
+
+      }catch(err){
+
+        status.textContent = 'Could not save checkout details. Please try again.';
+
+        return;
+
+      }
+
+
+      window.location.href = PAY_URL;
+
+    });
+
+
+    detectPincode();
+
+    checkForm();
+
+  }
+
+
+  // Run checkout independently
+  if(document.readyState === 'loading'){
+
+    document.addEventListener('DOMContentLoaded', initCheckout);
+
+  }else{
+
+    initCheckout();
+
+  }
+
+})();
+</script>
+
+
+<script>
+
+// Mobile menu
+var btn = document.getElementById('menuBtn');
+var menu = document.getElementById('menu');
+
+if(btn && menu){
+
+  btn.addEventListener('click', function(){
+
+    btn.classList.toggle('open');
+
+    menu.classList.toggle('show');
+
+  });
+
+  menu.querySelectorAll('a').forEach(function(a){
+
+    a.addEventListener('click', function(){
+
+      btn.classList.remove('open');
+
+      menu.classList.remove('show');
+
+    });
+
+  });
+
+}
+
+
+// Header shadow
+var header = document.getElementById('top');
+
+if(header){
+
+  function onScroll(){
+
+    header.classList.toggle('scrolled', window.scrollY > 10);
+
+  }
+
+  window.addEventListener('scroll', onScroll, {passive:true});
+
+  onScroll();
+
+}
+
+
+// Footer newsletter
+var offerForm = document.getElementById('offerForm');
+
+if(offerForm){
+
+  offerForm.addEventListener('submit', function(e){
+
+    e.preventDefault();
+
+    alert('Thanks for subscribing!');
+
+    e.target.reset();
+
+  });
+
+}
+
+
+// Footer year
+var yr = document.getElementById('yr');
+
+if(yr){
+
+  yr.textContent = new Date().getFullYear();
+
+}
+
+</script>
+
+<div class="container"><hr></div>
+
+
+<!-- FOOTER (same as home) -->
+<footer id="contact">
+  <div class="offer">
+    <div class="container offer-inner">
+      <div>
+        <h3>Get Offers &amp; New Arrivals</h3>
+        <p>Join our email list for exclusive discounts and launches.</p>
+      </div>
+      <form id="offerForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo">SILVERAS</a>
+      <p style="font-size:.9rem;font-weight:300">Simple, stylish silver watches made for everyday life.</p>
+    </div>
+    <div>
+      <h5>LINKS</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="wr.html">Warranty Registration</a></li>
+        <li><a href="https://ship.nimbuspost.com/tracking" target="_blank">Order Tracking</a></li>
+        <li><a href="pr.html">Product Return</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>POLICIES</h5>
+      <ul>
+        <li><a href="pp.html">Privacy Policy</a></li>
+        <li><a href="rnrp.html">Return & Refund Policy</a></li>
+        <li><a href="sp.html">Shipping Policy</a></li>
+        <li><a href="tnc.html">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>CONTACT US</h5>
+      <ul>
+        <li><a href="tel:9534567980">+91 95345 67980</a></li>
+        <li><a href="mailto:support@silveras.in">support@silveras.in</a></li>
+        <li>Plot No. 707/E, Phase III, GIDC, Vapi, Gujarat 396195.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <div class="container">© <span id="yr">2026</span> SILVERAS. All Rights Reserved.</div>
+  </div>
+</footer>
+<!--
+<a class="wa" href="https://wa.me/910000000000" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.2 1.4z"/></svg>
+</a>
+-->
+<!-- FULLSCREEN IMAGE VIEWER -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lb-count" id="lbCount"></div>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">&#8592;</button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next">&#8594;</button>
+  <div class="lb-stage" id="lbStage"></div>
+</div>
+
+<script>
+  // Mobile menu
+  const btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+  btn.addEventListener('click',()=>{btn.classList.toggle('open');menu.classList.toggle('show')});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{btn.classList.remove('open');menu.classList.remove('show')}));
+
+  // Header shadow
+  const header=document.getElementById('top');
+  const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>10);
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Reveal
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // ---------- Fullscreen viewer ----------
+  const lb=document.getElementById('lb'),stage=document.getElementById('lbStage'),count=document.getElementById('lbCount');
+  let items=[],idx=0,isOpen=false;
+
+  function render(){
+    const img=items[idx].querySelector('img');
+    stage.innerHTML='';
+    if(img){const i=document.createElement('img');i.src=img.currentSrc||img.src;i.alt=img.alt||'';stage.appendChild(i)}
+    else{const p=document.createElement('div');p.className='lb-ph';p.textContent='Add photo';stage.appendChild(p)}
+    count.textContent=(idx+1)+' / '+items.length;
+    const multi=items.length>1;
+    document.getElementById('lbPrev').style.display=multi?'grid':'none';
+    document.getElementById('lbNext').style.display=multi?'grid':'none';
+  }
+  function openLb(group,i){
+    items=[...document.querySelectorAll('[data-lb="'+group+'"]')];
+    idx=i;render();
+    lb.classList.add('show');requestAnimationFrame(()=>lb.classList.add('fade'));
+    document.body.classList.add('lock');
+    if(!isOpen){history.pushState({lb:1},'');isOpen=true}   // so Back button closes it
+  }
+  function hideLb(){
+    lb.classList.remove('fade');
+    setTimeout(()=>{if(!isOpen)lb.classList.remove('show')},300);
+    document.body.classList.remove('lock');
+  }
+  function closeLb(){
+    if(!isOpen)return;
+    isOpen=false;hideLb();
+    if(history.state&&history.state.lb)history.back();       // remove the extra history entry
+  }
+  window.addEventListener('popstate',()=>{if(isOpen){isOpen=false;hideLb()}});   // phone Back / browser Back
+
+  document.querySelectorAll('[data-lb]').forEach(el=>{
+    el.addEventListener('click',()=>{
+      const group=el.dataset.lb;
+      const list=[...document.querySelectorAll('[data-lb="'+group+'"]')];
+      openLb(group,list.indexOf(el));
+    });
+  });
+  const step=d=>{idx=(idx+d+items.length)%items.length;render()};
+  document.getElementById('lbPrev').addEventListener('click',e=>{e.stopPropagation();step(-1)});
+  document.getElementById('lbNext').addEventListener('click',e=>{e.stopPropagation();step(1)});
+  document.getElementById('lbClose').addEventListener('click',e=>{e.stopPropagation();closeLb()});
+  // tap on empty area closes
+  lb.addEventListener('click',e=>{if(!e.target.closest('img,.lb-btn,.lb-ph'))closeLb()});
+  // keyboard
+  document.addEventListener('keydown',e=>{
+    if(!isOpen)return;
+    if(e.key==='Escape')closeLb();
+    if(e.key==='ArrowLeft')step(-1);
+    if(e.key==='ArrowRight')step(1);
+  });
+  // swipe left/right
+  let sx=0;
+  lb.addEventListener('touchstart',e=>{sx=e.changedTouches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60&&items.length>1)step(dx<0?1:-1)});
+
+  // Footer newsletter + year
+  document.getElementById('offerForm').addEventListener('submit',e=>{e.preventDefault();alert('Thanks for subscribing!');e.target.reset()});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Couple Watch Combo (Men + Women) | SILVERAS</title>
+<meta name="description" content="SILVERAS Couple Watch Combo - a men's chrono-style watch and a women's Roman dial watch in one set.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;--bg-soft:#f3f5f7;
+    --silver-100:#eceff2;--silver-200:#dde1e6;--silver-300:#c3c9d0;--silver-500:#8a929b;
+    --ink:#20252b;--ink-soft:#5b636c;--accent:#363e47;
+    --radius:20px;
+    --shadow:0 10px 30px rgba(32,37,43,.08);--shadow-lg:0 22px 50px rgba(32,37,43,.16);
+    --max:1180px;
+    --head:"Playfair Display",Georgia,serif;
+    --body:"Poppins","Segoe UI",system-ui,sans-serif;
+    --logo:"Cinzel",Georgia,serif;
+    --metal:linear-gradient(110deg,#6f7780 0%,#2b323a 30%,#9aa2ab 50%,#2b323a 70%,#6f7780 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:76px;font-size:14.5px}
+  hr{border:0;border-top:1px solid var(--silver-200);margin:0}
+  body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body.lock{overflow:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{list-style:none}
+  button{font-family:inherit}
+  .container{width:min(100% - 32px,var(--max));margin-inline:auto}
+  section{padding:70px 0}
+  h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.2}
+  .metal-text{background:var(--metal);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 6s linear infinite}
+  @keyframes shimmer{to{background-position:-250% 0}}
+  .section-head{text-align:center;margin-bottom:40px}
+  .eyebrow{display:inline-block;font-size:.75rem;letter-spacing:4px;text-transform:uppercase;color:var(--silver-500);font-weight:500;margin-bottom:10px}
+  .section-head h2{font-size:clamp(1.7rem,3.6vw,2.4rem)}
+  .section-head .line{width:70px;height:3px;border-radius:3px;margin:16px auto 0;background:linear-gradient(90deg,transparent,var(--silver-500),transparent)}
+
+  .btn{position:relative;overflow:hidden;display:inline-block;padding:14px 34px;border-radius:999px;font-weight:500;font-size:.95rem;letter-spacing:.5px;border:1.5px solid var(--accent);cursor:pointer;transition:.3s;background:var(--accent);color:#fff;text-align:center}
+  .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:.6s}
+  .btn:hover::after{left:140%}
+  .btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(32,37,43,.25)}
+
+  .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .d1{transition-delay:.12s}.d2{transition-delay:.24s}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
+  header.scrolled{border-color:var(--silver-200);box-shadow:0 6px 20px rgba(32,37,43,.06)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{font-family:var(--logo);font-size:1.6rem;font-weight:700;letter-spacing:6px}
+  .nav ul{display:flex;gap:34px}
+  .nav ul a{font-size:.9rem;color:var(--ink-soft);position:relative;padding:6px 0;transition:.2s}
+  .nav ul a:hover,.nav ul a.active{color:var(--ink)}
+  .nav ul a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--accent);transition:.3s}
+  .nav ul a:hover::after,.nav ul a.active::after{width:100%}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;width:40px;height:40px;position:relative}
+  .menu-btn span,.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:8px;width:24px;height:2px;background:var(--ink);transition:.3s}
+  .menu-btn span{top:19px}
+  .menu-btn span::before{left:0;top:-7px}
+  .menu-btn span::after{left:0;top:7px}
+  .menu-btn.open span{background:transparent}
+  .menu-btn.open span::before{top:0;transform:rotate(45deg)}
+  .menu-btn.open span::after{top:0;transform:rotate(-45deg)}
+
+  /* Photo slots: replace the empty <div class="slot"></div> contents with <img src="..."> */
+  .slot{width:100%;height:100%;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#eef0f3 0 14px,#e6e9ed 14px 28px);color:var(--silver-500);font-size:.72rem;letter-spacing:2px;text-transform:uppercase;text-align:center;cursor:zoom-in}
+  .slot:empty::after{content:"Add photo"}
+  .slot img{width:100%;height:100%;object-fit:cover}
+
+  /* Breadcrumb */
+  .crumbs{padding:22px 0 0;font-size:.82rem;color:var(--silver-500)}
+  .crumbs a:hover{color:var(--ink)}
+  .crumbs span{margin:0 8px}
+
+  /* Product top */
+  .product{padding:26px 0 56px}
+  .product-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}
+  .gallery{position:sticky;top:96px}
+  .main-photo{aspect-ratio:1/1;border-radius:var(--radius);overflow:hidden;border:6px solid #fff;box-shadow:var(--shadow-lg);position:relative}
+  .main-photo .hint{position:absolute;right:14px;bottom:14px;background:rgba(255,255,255,.9);color:var(--ink-soft);font-size:.72rem;letter-spacing:1px;padding:4px 12px;border-radius:999px;pointer-events:none}
+  .thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+  .thumb{aspect-ratio:1/1;border-radius:12px;overflow:hidden;border:2px solid var(--silver-200);transition:.3s}
+  .thumb:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:var(--shadow)}
+
+  .info .tag{display:inline-block;font-size:.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--ink-soft);border:1px solid var(--silver-300);padding:5px 14px;border-radius:999px;background:#fff}
+  .info h1{font-size:clamp(1.5rem,3vw,2rem);margin:14px 0 10px}
+  .rating{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:.85rem}
+  .rating .stars{color:#a3abb4;letter-spacing:3px}
+  .price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:22px 0 6px}
+  .price strong{font-family:var(--head);font-size:2.1rem}
+  .price s{color:var(--silver-500);font-size:1.15rem}
+  .price span{color:#2f7a55;font-size:.85rem;font-weight:500;background:#e8f4ee;padding:4px 14px;border-radius:999px}
+  .tax{font-size:.8rem;color:var(--silver-500);margin-bottom:26px}
+  .info .btn{width:100%;font-size:1.05rem;padding:16px}
+  .points{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+  .points div{background:var(--bg-soft);border-radius:14px;padding:14px 10px;text-align:center;font-size:.78rem;color:var(--ink-soft);line-height:1.4}
+  .points b{display:block;color:var(--ink);font-weight:500;font-size:.85rem}
+
+  /* Description + specs */
+  .details{padding:50px 0}
+  .details-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .panel h3{font-size:1.2rem;margin-bottom:14px}
+  .panel p{color:var(--ink-soft);font-weight:300;font-size:.9rem;margin-bottom:12px}
+  .panel ul{display:grid;gap:8px;margin-top:6px}
+  .panel li{display:flex;gap:10px;font-size:.88rem;color:var(--ink-soft);font-weight:300}
+  .panel li::before{content:"–";flex:none;color:var(--silver-500)}
+  table{width:100%;border-collapse:collapse;font-size:.85rem}
+  tr{border-bottom:1px solid var(--silver-100)}
+  tr:first-child{border-top:1px solid var(--silver-100)}
+  th,td{padding:9px 0;text-align:left;vertical-align:top}
+  th{width:40%;font-weight:500;color:var(--ink)}
+  td{color:var(--ink-soft);font-weight:300}
+
+  .spec3 thead tr{border-top:0}
+  .spec3 thead th{font-family:var(--head);font-size:.95rem;padding-bottom:10px}
+  .spec3 th{width:auto}
+  .spec3 th:first-child{width:30%}
+
+  /* Reviews */
+  .summary{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:14px;color:var(--ink-soft)}
+  .summary b{font-family:var(--head);font-size:2.2rem;color:var(--ink)}
+  .summary .stars{color:#a3abb4;letter-spacing:3px}
+  .reviews{max-width:780px;margin:auto;display:flex;flex-direction:column;gap:26px}
+  .review{padding:0}
+  .user{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+  .user img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--silver-200);background:var(--silver-100)}
+  .user b{display:block;font-weight:500;line-height:1.3}
+  .verified{display:inline-flex;align-items:center;gap:6px;font-size:.72rem;color:#2f7a55;background:#e8f4ee;padding:2px 10px;border-radius:999px;margin-top:3px}
+  .verified::before{content:"✓";font-weight:700}
+  .review .stars{color:#a3abb4;letter-spacing:3px;font-size:.9rem;margin-bottom:8px}
+  .review p{color:var(--ink-soft);font-weight:300;font-size:.93rem;margin-bottom:16px}
+  .rphotos{display:grid;grid-template-columns:repeat(3,84px);gap:10px}
+  .rphotos .slot{aspect-ratio:1/1;height:auto;border-radius:10px;overflow:hidden}
+  .rphotos .slot:empty::after{content:"Photo"}
+
+  /* Footer (same as home) */
+  footer{background:#1c2126;color:#aeb6be}
+  .offer{background:linear-gradient(120deg,#2b323a,#3d4650,#2b323a);padding:46px 0}
+  .offer-inner{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .offer h3{font-size:1.7rem;color:#fff}
+  .offer p{font-size:.9rem;color:#c3c9d0;font-weight:300}
+  .offer form{display:flex;gap:10px;flex:1;min-width:280px;max-width:480px}
+  .offer input{flex:1;min-width:0;padding:14px 22px;border-radius:999px;border:0;font-size:.92rem;font-family:inherit;outline:none}
+  .offer .btn{background:#fff;color:var(--accent);border-color:#fff}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:40px;padding:64px 0 44px}
+  footer .logo{display:inline-block;margin-bottom:14px;background:linear-gradient(110deg,#fff,#9aa2ab,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  footer h5{color:#fff;font-family:var(--body);font-weight:500;font-size:.85rem;margin-bottom:18px;letter-spacing:3px}
+  footer li{margin-bottom:10px;font-size:.9rem;font-weight:300}
+  footer li a{transition:.25s;display:inline-block}
+  footer li a:hover{color:#fff;transform:translateX(5px)}
+  .copy{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;font-size:.82rem;font-weight:300}
+
+  .wa{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.28);transition:.3s}
+  .wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--accent);animation:ping 2.2s ease-out infinite}
+  @keyframes ping{to{transform:scale(1.7);opacity:0}}
+  .wa:hover{transform:scale(1.1)}
+  .wa svg{width:26px;height:26px;fill:#fff}
+
+  /* Fullscreen lightbox */
+  .lb{position:fixed;inset:0;z-index:100;background:rgba(12,14,17,.95);display:none;align-items:center;justify-content:center;opacity:0;transition:opacity .3s}
+  .lb.show{display:flex}
+  .lb.fade{opacity:1}
+  .lb-stage{width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:70px 16px}
+  .lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;animation:zoom .35s ease}
+  .lb-ph{width:min(520px,90%);aspect-ratio:1/1;border-radius:12px;display:grid;place-items:center;background:repeating-linear-gradient(135deg,#2a3037 0 14px,#242a30 14px 28px);color:#8a929b;letter-spacing:3px;text-transform:uppercase;font-size:.8rem;animation:zoom .35s ease}
+  @keyframes zoom{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+  .lb-btn{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:1.4rem;cursor:pointer;transition:.25s;display:grid;place-items:center}
+  .lb-btn:hover{background:rgba(255,255,255,.28)}
+  .lb-close{top:16px;right:16px;font-size:1.6rem}
+  .lb-prev{left:16px;top:50%;transform:translateY(-50%)}
+  .lb-next{right:16px;top:50%;transform:translateY(-50%)}
+  .lb-count{position:absolute;top:26px;left:50%;transform:translateX(-50%);color:#c3c9d0;font-size:.85rem;letter-spacing:3px}
+
+  /* Responsive */
+  @media (max-width:900px){
+    section{padding:56px 0}
+    .product-grid,.details-grid{grid-template-columns:1fr;gap:34px}
+    .gallery{position:static}
+    .reviews{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:760px){
+    .menu-btn{display:block}
+    .nav ul{position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--silver-200);max-height:0;overflow:hidden;transition:max-height .4s ease}
+    .nav ul.show{max-height:360px;box-shadow:0 14px 24px rgba(32,37,43,.08)}
+    .nav ul li a{display:block;padding:16px 24px;border-top:1px solid var(--silver-100)}
+    .nav ul a::after{display:none}
+  }
+  @media (max-width:620px){
+    .footer-grid{grid-template-columns:1fr;gap:30px}
+    .offer form{flex-direction:column;max-width:none}
+    .thumbs{gap:8px}
+    .panel{padding:24px 20px}
+    .points{grid-template-columns:1fr 1fr 1fr;gap:8px}
+    .lb-prev,.lb-next{width:42px;height:42px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="top">
+  <div class="container nav">
+    <a href="index.html" class="logo metal-text">SILVERAS</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu"><span></span></button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#products" class="active">Watches</a></li>
+      <li><a href="index.html#quality">Quality</a></li>
+      <li><a href="index.html#reviews">Reviews</a></li>
+      <li><a href="index.html#faq">FAQs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+  <div class="container product-grid">
+<style>
+@keyframes comboShimmer {
+    0% { background-position:200% center; }
+    100% { background-position:-200% center; }
+}
+
+@keyframes livePulse {
+    0%, 100% {
+        opacity:1;
+        box-shadow:0 0 0 0 #22c55e60;
+    }
+    50% {
+        opacity:.8;
+        box-shadow:0 0 0 5px #22c55e00;
+    }
+}
+
+@keyframes barEndGlow {
+    0%, 100% {
+        box-shadow:0 0 3px 1px #343c4450;
+    }
+    50% {
+        box-shadow:0 0 8px 4px #343c4460;
+    }
+}
+</style>
+
+<!-- Daily Combo Offer -->
+<div style="background:#f8f8f8;border:1px solid #e5e5e5;border-radius:12px;padding:15px;margin:15px 0;font-family:Arial,sans-serif;color:#303840;">
+
+    <div style="font-size:15px;font-weight:700;text-align:center;letter-spacing:.5px;margin-bottom:14px;">
+        🎁 LIMITED FREE COMBO 🎁
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+
+        <span style="font-size:12px;color:#666;">
+            Remaining
+        </span>
+
+        <strong id="comboCount" style="font-size:18px;">
+            50/50
+        </strong>
+
+    </div>
+
+    <!-- Progress Bar + LIVE -->
+    <div style="display:flex;align-items:center;gap:12px;">
+
+        <div style="flex:1;height:8px;background:#e3e5e6;border-radius:20px;">
+
+            <div id="comboBar" style="position:relative;height:100%;width:100%;background:linear-gradient(90deg,#343c44 25%,#85909b 50%,#343c44 75%);background-size:200% 100%;border-radius:20px;transition:width .5s;animation:comboShimmer 2s linear infinite;">
+
+                <!-- Moving Glowing Dot -->
+                <span style="position:absolute;right:0;top:50%;transform:translateY(-50%);width:10px;height:10px;border-radius:50%;background:#343c44;animation:barEndGlow 1.2s ease-in-out infinite;"></span>
+
+            </div>
+
+        </div>
+
+        <!-- LIVE Indicator -->
+        <div style="display:flex;align-items:center;gap:5px;color:#258653;font-size:10px;font-weight:700;letter-spacing:.5px;">
+
+            <span style="width:7px;height:7px;background:#22c55e;border-radius:50%;animation:livePulse 1.5s infinite;"></span>
+
+            LIVE
+
+        </div>
+
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:11px;">
+
+        <span id="comboLeft" style="color:#527a65;">
+            50 Combo Available Only
+        </span>
+
+        <span style="background:#e9ebed;padding:5px 8px;border-radius:5px;font-weight:600;">
+            <span id="comboTimer">00:00:00</span>
+        </span>
+
+    </div>
+
+</div>
+
+<script>
+function updateComboOffer() {
+
+    const total = 50;
+    const day = 86400000;
+    const istOffset = 19800000;
+
+    const now = Date.now() + istOffset;
+    const elapsed = now % day;
+
+    const remaining = Math.max(
+        1,
+        total - Math.floor(elapsed / (day / total))
+    );
+
+    const seconds = Math.ceil((day - elapsed) / 1000);
+
+    const h = String(Math.floor(seconds / 3600)).padStart(2, '0');
+    const m = String(Math.floor((seconds % 3600) / 60)).padStart(2, '0');
+    const s = String(seconds % 60).padStart(2, '0');
+
+    document.getElementById('comboCount').textContent =
+        remaining + '/' + total;
+
+    document.getElementById('comboLeft').textContent =
+        remaining + ' Combo Available Only';
+
+    document.getElementById('comboBar').style.width =
+        (remaining / total * 100) + '%';
+
+    document.getElementById('comboTimer').textContent =
+        h + ':' + m + ':' + s;
+}
+
+updateComboOffer();
+setInterval(updateComboOffer, 1000);
+</script>
+  </div>
+
+
+<section class="product">
+
+  <div class="container product-grid">
+
+    <!-- Gallery: put your  inside each .slot -->
+    <div class="gallery reveal">
+      <div class="main-photo">
+        <div class="slot" data-lb="product"><img src="imgs/combo.png" ></div>
+        <span class="hint">Tap to zoom</span>
+      </div>
+      <div class="thumbs">
+        
+        <div class="thumb"><div class="slot" data-lb="product"><img src="imgs/c2.png" ></div></div>
+        <div class="thumb"><div class="slot" data-lb="product"><img src="imgs/mwws.png" ></div></div>
+        
+        <div class="thumb"><div class="slot" data-lb="product"><img src="imgs/c4.png" ></div></div>
+        <div class="thumb"><div class="slot" data-lb="product"><img src="imgs/wwws.png" ></div></div>
+
+        <div class="thumb"><div class="slot" data-lb="product"><img src="imgs/c5.png" ></div></div>
+      </div>
+    </div>
+
+    <div class="info reveal d1">
+
+      <h1>SILVERAS Couple Watch Combo (Men + Women)</h1>
+      
+      <div class="price"><strong>FREE</strong><s>₹948</s><span>₹110 Delivery Fee Appl.</span></div>
+      <br>
+      <a href="combocheckout.html" class="btn">Buy Now</a>
+      
+
+    </div>
+<!-- REVIEW PHOTO STRIP: paste right below the Buy Now button (style + script included) -->
+<a href="#reviews" class="rv-strip" aria-label="See customer reviews">
+  <div class="rv-track" id="rvTrack">
+    <!-- Replace each empty div with:  -->
+    <div class="rv-item"><img src="https://images.meesho.com/images/ratings_reviews/5300996994/5329440468/5300996994_5329440468_bc580133ec0e0.avif?width=512"></div>
+    <div class="rv-item"><img src="https://images.meesho.com/images/ratings_reviews/7666166457/7704639940/7666166457_7704639940_d47beaf37744c.avif?width=512"></div>
+    <div class="rv-item"><img src="https://images.meesho.com/images/ratings_reviews/5961892469/5993361490/5961892469_5993361490_110ddcb4c8004.avif?width=512"></div>
+    <div class="rv-item"><img src="https://images.meesho.com/images/ratings_reviews/8232547930/8273282365/8232547930_8273282365_2cf6d04657cc9.avif?width=512"></div>
+    <div class="rv-item"><img src="https://images.meesho.com/images/ratings_reviews/8694495676/8737561960/8694495676_8737561960_bf118697b3f42.avif?width=512"></div>
+    <div class="rv-item"><img src="https://images.meesho.com/images/ratings_reviews/7681790507/7720330787/7681790507_7720330787_dfb209350288d.avif?width=512"></div>
+    <div class="rv-item"><img src="https://images.meesho.com/images/ratings_reviews/7774103219/7812983350/7774103219_7812983350_394effcb8398b.avif?width=512"></div>
+  </div>
+
+  <style>
+    .rv-strip{display:block;margin-top:18px;overflow:hidden;border-radius:14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+    .rv-track{display:flex;gap:10px;width:max-content;animation:rvScroll 22s linear infinite}
+    .rv-strip:hover .rv-track{animation-play-state:paused}
+    .rv-item{flex:none;width:64px;height:64px;border-radius:12px;overflow:hidden;border:2px solid #dde1e6;background:repeating-linear-gradient(135deg,#eef0f3 0 10px,#e6e9ed 10px 20px)}
+    .rv-item img{width:100%;height:100%;object-fit:cover;display:block}
+    @keyframes rvScroll{to{transform:translateX(-50%)}}
+    @media (prefers-reduced-motion:reduce){.rv-track{animation:none}}
+  </style>
+
+  <script>
+    // Duplicate the items once so the loop is seamless
+    (function(){
+      var t=document.getElementById('rvTrack');
+      t.innerHTML+=t.innerHTML;
+    })();
+  </script>
+</a>
+
+
+
+  </div>
+
+</section>
+
+
+
+<div class="container"><hr></div>
+
+<!-- DESCRIPTION + SPECS -->
+<section class="details">
+  <div class="container details-grid">
+    <div class="panel reveal">
+      <h3>Product Description</h3>
+      <p>A matching pair for two. The men's watch has a white dial with black sub-dials and a red second hand, while the women's watch has a slim silver dial with Roman numerals. Both share the same clean silver stainless steel finish, so they look great together.</p>
+      <p>Both watches run on a reliable quartz movement and keep accurate time without any winding. A perfect gift for anniversaries, weddings, birthdays and festivals. The sub-dials on the men's watch are for design only.</p>
+      <ul>
+        <li>Men's: white dial, black sub-dial design, red second hand</li>
+        <li>Women's: slim silver dial with Roman numerals</li>
+        <li>Stainless steel case and link strap in silver finish on both</li>
+        <li>Quartz movement, analog display, secure clasp</li>
+        <li>Better price than buying the two watches separately</li>
+      </ul>
+    </div>
+    <div class="panel reveal d2">
+      <h3>Specifications</h3>
+      <table class="spec3">
+        <thead><tr><th></th><th>Men's Watch</th><th>Women's Watch</th></tr></thead>
+        <tr><th>Brand</th><td>SILVERAS</td><td>SILVERAS</td></tr>
+        <tr><th>Movement</th><td>Quartz</td><td>Quartz</td></tr>
+        <tr><th>Display</th><td>Analog</td><td>Analog</td></tr>
+        <tr><th>Dial</th><td>White, black sub-dials</td><td>Silver-white, Roman numerals</td></tr>
+        <tr><th>Case Size</th><td>42 mm</td><td>32 mm</td></tr>
+        <tr><th>Case Thickness</th><td>11 mm</td><td>8 mm</td></tr>
+        <tr><th>Strap Material</th><td>Stainless steel</td><td>Stainless steel</td></tr>
+        <tr><th>Strap Width</th><td>20 mm</td><td>14 mm</td></tr>
+        <tr><th>Fits Wrist Up To</th><td>21 cm</td><td>17 cm</td></tr>
+        <tr><th>Weight</th><td>Approx. 150 g</td><td>Approx. 70 g</td></tr>
+        <tr><th>Water Resistance</th><td>Splash resistant only</td><td>Splash resistant only</td></tr>
+        <tr><th>In the Box</th><td colspan="2">1 Men's Watch + 1 Women's Watch</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="container"><hr></div>
+
+<!-- REVIEWS -->
+<section id="reviews" style="padding:50px 0 64px">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Customer</span>
+      <h2>Reviews</h2>
+
+      <div class="line"></div>
+    </div>
+
+    <div class="reviews">
+      <!-- Each review: change name, text and put 3 photos inside the .slot divs. Profile pic: replace src with a real photo. -->
+      <article class="review reveal">
+        <div class="user">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF85_f649LFJpPtpSBS1O_9b14g7LVvhGwf89FnwLBLA&s=10">
+          <div><b>Rahul Patil</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>Dono watches ka design kaafi accha hai. Silver colour mein classy look aa raha hai. 👍</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r1"><img src="https://images.meesho.com/images/ratings_reviews/5300996994/5329440468/5300996994_5329440468_bc580133ec0e0.avif?width=512"></div><div class="slot" data-lb="r1"><img src="https://images.meesho.com/images/ratings_reviews/5300996994/5329440468/5300996994_5329440468_78f5f1111b42c.avif?width=512"></div><div class="slot" data-lb="r1"><img src="https://images.meesho.com/images/ratings_reviews/5300996994/5329440468/5300996994_5329440468_3485235bfcbf0.avif?width=512"></div>
+        </div>
+      </article>
+      <hr>
+      <article class="review reveal d1">
+        <div class="user">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUw92fEDa8x_L_Mi7pHdLzOwjo8qUl6tre-OCSuQUsug&s=10">
+          <div><b>Priya Sharma</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★☆</div>
+        <p>Women's watch ka dial bahut elegant hai. Perfect couple combo ❤️</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r2"><img src="https://images.meesho.com/images/ratings_reviews/5696553312/5726714571/5696553312_5726714571_e03a70d6e9f5a.avif?width=512"></div><div class="slot" data-lb="r2"><img src="https://images.meesho.com/images/ratings_reviews/5696553312/5726714571/5696553312_5726714571_cab53269a4b06.avif?width=512"></div>
+        </div>
+      </article>
+      <hr>
+      <article class="review reveal">
+        <div class="user">
+          <img src="https://ui-avatars.com/api/?name=Akash+V&size=128&background=eceff2&color=363e47&bold=true" alt="Vikas D.">
+          <div><b>Akash Verma</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>Price ke hisab se design kaafi attractive hai. Mens watch ka sporty look pasand aaya.</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r3"><img src="https://images.meesho.com/images/ratings_reviews/7666166457/7704639940/7666166457_7704639940_ef380bd18e7a8.avif?width=512"></div><div class="slot" data-lb="r3"><img src="https://images.meesho.com/images/ratings_reviews/7666166457/7704639940/7666166457_7704639940_d47beaf37744c.avif?width=512"></div>
+        </div>
+      </article>
+      <hr>
+      <article class="review reveal d1">
+        <div class="user">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt497vetsbslbW0ZwlDf2bvcONf5e2fd5EyaSm1rBoBQ&s=10">
+          <div><b>Sneha Kulkarni</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>Simple yet stylish. Mujhe silver watches waise bhi bahut pasand hain. 🥰</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/5961892469/5993361490/5961892469_5993361490_54ee9cd3de83f.avif?width=512"></div>
+        </div>
+      </article>
+            <hr>
+      <article class="review reveal d1">
+        <div class="user">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRGP1g9Rq-F98_nKyG4xOlQcDCFNrm-m_vEItZj8qSqQ&s=10">
+          <div><b>Rohit Jadhav</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>Couple gifting ke liye kaam aya bhai 🔥</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/8016514708/8056311842/8016514708_8056311842_35550ca7af9cc.avif?width=512"></div><div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/8016514708/8056311842/8016514708_8056311842_d9b9e3fd3199a.avif?width=512"></div><div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/8016514708/8056311842/8016514708_8056311842_8173a18099f10.avif?width=512"></div>
+        </div>
+      </article>
+                  <hr>
+      <article class="review reveal d1">
+        <div class="user">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuNsOyN3EuAY_1DkmtWTJBbgex2jA3Do8cxhalh58AUg&s=10">
+          <div><b>Neha Singh</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>Dono watches matching hain but apna alag style bhi hai. Loved the design!</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/8232547930/8273282365/8232547930_8273282365_c609fe97bb84a.avif?width=512"></div><div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/8232547930/8273282365/8232547930_8273282365_2cf6d04657cc9.avif?width=512"></div>
+        </div>
+      </article>
+              <hr>
+      <article class="review reveal d1">
+        <div class="user">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpOthY4suEBOT8u_E5qCbd4I9ub8UGF0V3GqL1y8kvAA&s=10">
+          <div><b>Aditya Chauhan</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>White dial aur silver chain ka combination ekdum classy hai. 👌</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/7242291768/7279049921/7242291768_7279049921_60728d39c5fa4.avif?width=512"></div>
+        </div>
+      </article>
+       <hr>
+      <article class="review reveal d1">
+        <div class="user">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt7sBb6PuIUy6JtBo6SNVYY40uuh5OJvj6mH2dpnhSRA&s=10">
+          <div><b>Pooja Deshmukh</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>Anniversary gift ke liye perfect combo tha 😍</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/8694495676/8737561960/8694495676_8737561960_0ea67c37ca243.avif?width=512"></div><div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/8694495676/8737561960/8694495676_8737561960_142d1ff95ea10.avif?width=512"></div>
+        </div>
+      </article>
+      <hr>
+      <article class="review reveal d1">
+        <div class="user">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX9ydHnfGfq6_fMc64Xpx4uXgavtgtmQapEKOIt32jSw&s">
+          <div><b>Vishal Gupta</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>Men's watch ka dial kaafi attractive hai. Formal outfits pe bhi suit kar raha.</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/6152316810/6184712631/6152316810_6184712631_fa8183882a725.avif?width=512"></div>
+        </div>
+      </article>
+      <hr>
+      <article class="review reveal d1">
+        <div class="user">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ9YCmjzAEqMKkzZCsaCsAGj3ymN1ZGvhVhVax71Q8QA&s=10">
+          <div><b>Anjali Mehta</b><span class="verified">Verified User</span></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p>Bahut pyara combo hai. Thank you. ❤️</p>
+        <div class="rphotos">
+          <div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/7850082006/7889262088/7850082006_7889262088_ce2e5d26222a3.avif?width=512"></div><div class="slot" data-lb="r4"><img src="https://images.meesho.com/images/ratings_reviews/7850082006/7889262088/7850082006_7889262088_459faaec69c4a.avif?width=512"></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER (same as home) -->
+<footer id="contact">
+  <div class="offer">
+    <div class="container offer-inner">
+      <div>
+        <h3>Get Offers &amp; New Arrivals</h3>
+        <p>Join our email list for exclusive discounts and launches.</p>
+      </div>
+      <form id="offerForm">
+        <input type="email" placeholder="Enter your email" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo">SILVERAS</a>
+      <p style="font-size:.9rem;font-weight:300">Simple, stylish silver watches made for everyday life.</p>
+    </div>
+    <div>
+      <h5>LINKS</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="wr.html">Warranty Registration</a></li>
+        <li><a href="https://ship.nimbuspost.com/tracking" target="_blank">Order Tracking</a></li>
+        <li><a href="pr.html">Product Return</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>POLICIES</h5>
+      <ul>
+        <li><a href="pp.html">Privacy Policy</a></li>
+        <li><a href="rnrp.html">Return & Refund Policy</a></li>
+        <li><a href="sp.html">Shipping Policy</a></li>
+        <li><a href="tnc.html">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>CONTACT US</h5>
+      <ul>
+        <li><a href="tel:9534567980">+91 95345 67980</a></li>
+        <li><a href="mailto:support@silveras.in">support@silveras.in</a></li>
+        <li>Plot No. 707/E, Phase III, GIDC, Vapi, Gujarat 396195.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <div class="container">© <span id="yr">2026</span> SILVERAS. All Rights Reserved.</div>
+  </div>
+</footer>
+<!--
+<a class="wa" href="https://wa.me/910000000000" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.2 1.4z"/></svg>
+</a>
+-->
+<!-- FULLSCREEN IMAGE VIEWER -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lb-count" id="lbCount"></div>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">&#8592;</button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next">&#8594;</button>
+  <div class="lb-stage" id="lbStage"></div>
+</div>
+
+<script>
+  // Mobile menu
+  const btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+  btn.addEventListener('click',()=>{btn.classList.toggle('open');menu.classList.toggle('show')});
+  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{btn.classList.remove('open');menu.classList.remove('show')}));
+
+  // Header shadow
+  const header=document.getElementById('top');
+  const onScroll=()=>header.classList.toggle('scrolled',window.scrollY>10);
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  // Reveal
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // ---------- Fullscreen viewer ----------
+  const lb=document.getElementById('lb'),stage=document.getElementById('lbStage'),count=document.getElementById('lbCount');
+  let items=[],idx=0,isOpen=false;
+
+  function render(){
+    const img=items[idx].querySelector('img');
+    stage.innerHTML='';
+    if(img){const i=document.createElement('img');i.src=img.currentSrc||img.src;i.alt=img.alt||'';stage.appendChild(i)}
+    else{const p=document.createElement('div');p.className='lb-ph';p.textContent='Add photo';stage.appendChild(p)}
+    count.textContent=(idx+1)+' / '+items.length;
+    const multi=items.length>1;
+    document.getElementById('lbPrev').style.display=multi?'grid':'none';
+    document.getElementById('lbNext').style.display=multi?'grid':'none';
+  }
+  function openLb(group,i){
+    items=[...document.querySelectorAll('[data-lb="'+group+'"]')];
+    idx=i;render();
+    lb.classList.add('show');requestAnimationFrame(()=>lb.classList.add('fade'));
+    document.body.classList.add('lock');
+    if(!isOpen){history.pushState({lb:1},'');isOpen=true}   // so Back button closes it
+  }
+  function hideLb(){
+    lb.classList.remove('fade');
+    setTimeout(()=>{if(!isOpen)lb.classList.remove('show')},300);
+    document.body.classList.remove('lock');
+  }
+  function closeLb(){
+    if(!isOpen)return;
+    isOpen=false;hideLb();
+    if(history.state&&history.state.lb)history.back();       // remove the extra history entry
+  }
+  window.addEventListener('popstate',()=>{if(isOpen){isOpen=false;hideLb()}});   // phone Back / browser Back
+
+  document.querySelectorAll('[data-lb]').forEach(el=>{
+    el.addEventListener('click',()=>{
+      const group=el.dataset.lb;
+      const list=[...document.querySelectorAll('[data-lb="'+group+'"]')];
+      openLb(group,list.indexOf(el));
+    });
+  });
+  const step=d=>{idx=(idx+d+items.length)%items.length;render()};
+  document.getElementById('lbPrev').addEventListener('click',e=>{e.stopPropagation();step(-1)});
+  document.getElementById('lbNext').addEventListener('click',e=>{e.stopPropagation();step(1)});
+  document.getElementById('lbClose').addEventListener('click',e=>{e.stopPropagation();closeLb()});
+  // tap on empty area closes
+  lb.addEventListener('click',e=>{if(!e.target.closest('img,.lb-btn,.lb-ph'))closeLb()});
+  // keyboard
+  document.addEventListener('keydown',e=>{
+    if(!isOpen)return;
+    if(e.key==='Escape')closeLb();
+    if(e.key==='ArrowLeft')step(-1);
+    if(e.key==='ArrowRight')step(1);
+  });
+  // swipe left/right
+  let sx=0;
+  lb.addEventListener('touchstart',e=>{sx=e.changedTouches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60&&items.length>1)step(dx<0?1:-1)});
+
+  // Footer newsletter + year
+  document.getElementById('offerForm').addEventListener('submit',e=>{e.preventDefault();alert('Thanks for subscribing!');e.target.reset()});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
